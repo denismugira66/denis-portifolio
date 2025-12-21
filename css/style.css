@@ -511,43 +511,42 @@ footer .social-links a {
         flex-wrap: wrap;
     }
 
+    /* Use the off-canvas mobile nav pattern (match the 900px rules)
+       so the hamburger consistently opens a right-side panel. */
     .nav-links {
-        display: none;
-        flex-direction: column;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100%;
+        width: 80%;
+        max-width: 320px;
         background: #fff;
-        position: absolute;
-        top: 70px;
-        right: 0;
-        width: 100%;
-        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
-        padding: 1rem 0;
-        border-top: 2px solid #2f5bea;
-        animation: slideDown 0.3s ease-out;
+        flex-direction: column;
+        padding: 4rem 1.5rem;
+        gap: 1.25rem;
+        box-shadow: -8px 0 24px rgba(15,15,15,0.08);
+        transition: right 0.28s ease;
+        z-index: 1100;
+        display: flex;
+        align-items: flex-start;
     }
 
     .nav-links.active {
-        display: flex;
-    }
-
-    @keyframes slideDown {
-        from {
-            opacity: 0;
-            transform: translateY(-10px);
-        }
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
+        right: 0;
     }
 
     .nav-links li {
-        padding: 0.75rem 2rem;
+        padding: 0.75rem 0;
+        width: 100%;
         border-bottom: 1px solid #f0f0f0;
     }
 
     .nav-links a {
         display: block;
         font-weight: 500;
+        font-size: 1.05rem;
+        color: #111;
+        padding: 0.45rem 0;
         transition: color 0.3s ease;
     }
 
@@ -559,10 +558,8 @@ footer .social-links a {
         display: flex;
         width: 40px;
         height: 40px;
-    }
-
-    .menu-toggle .fa.fa-bars::before {
-        content: "\f0c9";
+        align-items: center;
+        justify-content: center;
     }
 
     .hero-contact {
