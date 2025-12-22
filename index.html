@@ -4,24 +4,29 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Denis Mugira - Web Developer & Creative Designer</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css"/>
 </head>
 <body>
     <header>
         <div class="container">
             <nav class="navbar">
                 <div class="logo">DENIS <span>MUGIRA</span></div>
-                <ul class="nav-links">
+                <ul class="nav-links" id="primary-nav" role="menu" aria-label="Primary navigation">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#services">Services</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
-                <div class="menu-toggle">
-                <div class="fa fa-bars"></div>
-                </div>
+                <button class="menu-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="hamburger">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </span>
+                </button>
             </nav>
+            <div class="nav-overlay" aria-hidden="true"></div>
         </div>
     </header>
 
@@ -39,9 +44,6 @@
                     <span>denismugira@gmail.com</span>
                 </div>
             </div>
-            <div class="hero-buttons">
-                <a href="Denis_Mugira_CV.pdf" class="btn" target="_blank">View CV</a>
-                <a href="Denis_Mugira_CV.pdf" download="Denis_Mugira_CV.pdf" class="btn">Download CV</a>
             </div>
         </div>
     </section>
@@ -52,7 +54,7 @@
                 <div class="about-text">
                     <h2>About Me</h2>
                     <p>I’m a passionate web developer who turns ideas into clean, responsive websites and interactive experiences. I focus on HTML, CSS, UI design, and integrating AI tools to speed up creative workflows. I enjoy building portfolio sites and small web apps for local businesses and student groups.</p>
-                    <p>when i`m not coding, i enjoy reading, traveling and exploring new technologies. I believe in continuous learning and sharing knowlegde.</p>
+                    <p>When I'm not coding, I enjoy reading, traveling, and exploring new technologies. I believe in continuous learning and sharing knowledge.</p>
                 </div>
             </div>
         </div>
@@ -269,5 +271,4 @@
 
     <script src="script.js"></script>
 </body>
-
 </html>
